@@ -1,0 +1,7 @@
+{
+  "name": "Nordic Sensor Assistant",
+  "description": "A professional configuration tool for Nordic RF54 series parking sensors, featuring real-time logs, protocol testing, and firmware updates.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
